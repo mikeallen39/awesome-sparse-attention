@@ -59,6 +59,7 @@ Why this structure:
 |---|---|---|---|
 | [Quest](https://arxiv.org/abs/2406.10774) | Query-aware KV page selection for long-context decoding. | ICML 2024 | LLM, KV-cache, dynamic sparse |
 | [Loki](https://arxiv.org/abs/2406.02542) | Uses low-rank key structure to rank and select important tokens. | NeurIPS 2024 | LLM, token selection, low-rank |
+| [OmniKV](https://openreview.net/forum?id=ulCAPXYXfa) | Selects tokens in one layer at each decoding step and reuses their indices across layers without evicting KV pairs. | ICLR 2025 | LLM, training-free, dynamic sparse attention |
 | [FlexPrefill](https://arxiv.org/abs/2502.20766) | Adaptive sparse prefill with context-aware head-wise sparsity decisions. | ICLR 2025 | LLM, prefill, adaptive sparse |
 | [XAttention](https://arxiv.org/abs/2503.16428) | Block sparse attention with antidiagonal scoring for efficient block selection. | arXiv 2025.03 | LLM, block-sparse, long-context |
 | [SampleAttention](https://arxiv.org/abs/2406.15486) | Structured sparse attention with CRA-based recall control for near-lossless acceleration. | arXiv 2024.06 | LLM, structured sparse, prefill |
@@ -188,6 +189,7 @@ Why this structure:
 |---|---|---|---|
 | [flash-attention](https://github.com/Dao-AILab/flash-attention) | Core dense attention kernel baseline used by most modern sparse-attention work. | Repo | kernel, baseline |
 | [Block-Sparse-Attention](https://github.com/mit-han-lab/Block-Sparse-Attention) | MIT Han Lab repository for block-sparse attention kernels and related efficient-attention work. | Repo | kernel, block-sparse |
+| [SparseEngine](https://github.com/CURRENTF/SparseEngine) | Lets sparse attention methods manage their own KV cache layouts and eviction policies under a shared scheduler. | [arXiv 2026.09](https://arxiv.org/abs/2609.39068) | LLM, serving, KV cache |
 
 ## Contributing
 
